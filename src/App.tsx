@@ -827,7 +827,7 @@ export default function App() {
 
   // STAGE 3: DASHBOARD ALA PUBGM-CRP (sidebar + konten)
   return (
-    <div className="relative min-h-screen bg-[#070D19] text-slate-100 lg:flex overflow-x-hidden">
+    <div className="relative min-h-screen bg-[#070D19] text-slate-100 lg:flex overflow-x-clip">
       {/* Ambient Glassy Celestial Background Glows */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden">
         <img
