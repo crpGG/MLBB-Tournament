@@ -38,7 +38,7 @@ interface Props {
 export const AppSidebar: React.FC<Props> = ({ items, active, onSelect, isStaff, saweriaUrl, bestOf }) => (
   <>
     {/* Desktop */}
-    <aside className="hidden lg:flex flex-col gap-5 w-72 shrink-0 sticky top-0 h-screen overflow-y-auto px-3 py-6 glass-bar border-r border-[#1B2744]">
+    <aside className="hidden lg:flex flex-col gap-5 w-72 shrink-0 sticky top-0 self-start z-20 h-screen overflow-y-auto px-3 py-6 glass-bar border-r border-[#1B2744]">
       <div className="px-2 pb-4 border-b border-[#1B2744] space-y-3">
         <BrandMark />
         <div>
